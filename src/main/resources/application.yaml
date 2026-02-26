@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: miniwise
+  datasource:
+    url: jdbc:postgresql://localhost:5432/miniwise
+    username: miniwise
+    password: miniwise
+  flyway:
+    repair-on-migrate: true

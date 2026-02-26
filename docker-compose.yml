@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: miniwise-db
+    environment:
+      POSTGRES_DB: miniwise
+      POSTGRES_USER: miniwise
+      POSTGRES_PASSWORD: miniwise
+    ports:
+      - "5432:5432"
+    volumes:
+      - miniwise_pgdata:/var/lib/postgresql/data
+
+volumes:
+  miniwise_pgdata:
